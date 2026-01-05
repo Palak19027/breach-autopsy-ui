@@ -79,7 +79,7 @@ function Upload({ onSuccess }) {
     formData.append("file", file);
 
     try {
-      const res = await fetch("http://127.0.0.1:8000/upload_logs", {
+      const res = await fetch("https://breach-autopsy-backend.onrender.com/upload_logs", {
         method: "POST",
         body: formData,
       });
